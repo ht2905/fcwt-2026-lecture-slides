@@ -11,6 +11,16 @@ This repository hosts interactive slide decks and accompanying practical materia
 
 For the live schedule, lecture slide links, and accompanying Google Colab notebooks, see [`syllabus.md`](syllabus.md).
 
+### Repository Layout
+
+```text
+fcwt-2026-lecture-slides/
+├── lecture-02/   # Linux Environment & File System Navigation (index.html)
+├── lecture-04/   # Command-Line Tools, Text Processing & Automation (index.html)
+├── syllabus.md   # Lecture schedule, live slide links, and Colab notebooks
+└── README.md     # Repository overview and offline viewing guide
+```
+
 ---
 
 ## Slide Navigation & Features
