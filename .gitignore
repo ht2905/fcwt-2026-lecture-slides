@@ -38,3 +38,7 @@ artifacts/
 !.env.example
 *.pem
 *.key
+
+# Script-generated figures & build outputs (keep sources tracked)
+**/figures/generated/
+**/build/
