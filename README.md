@@ -47,3 +47,11 @@ Each lecture directory contains a self-contained `index.html` file bundling all 
     git clone https://github.com/ht2905/fcwt-2026-lecture-slides.git
     ```
 2. Open the desired lecture's `index.html` file directly in any modern web browser.
+
+---
+
+## License
+
+These lecture slides are licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) license. Copyright (c) 2026 Tran Quoc Hoang.
+
+You may share and adapt the material for any purpose with appropriate attribution. Bundled third-party Reveal.js assets and fonts remain under their respective upstream licenses.
